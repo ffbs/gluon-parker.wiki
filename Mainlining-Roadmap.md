@@ -37,3 +37,15 @@ Parker identifies nodes by their wireguard pubkey.
 So it's useful to show it to the user.
 This could maybe be unified with `mesh-vpn-wireguard` from upstream.
 ([Commit](https://github.com/ffbs/gluon-parker/commit/a101f384647eeaa03fa560b540e9832d49f21067))
+
+# packages
+
+## Add `ebt-nat` to `ebtables-tiny`
+
+Parker uses `dnat` with `ebtables`. Thus we have a [patch from Linus](https://github.com/freifunk-gluon/packages/pull/191/commits/633954d571cc6afb3d780c0069bde41418aa0346) on `packages`.
+This has already been part of [this PR](https://github.com/freifunk-gluon/packages/pull/191) that has not been merged since there is already a PR that tries to [switch to nftables](https://github.com/freifunk-gluon/gluon/pull/2783).
+
+# uradvd
+
+We have a [changes](https://gitli.stratum0.org/ffbs/uradvd/-/commits/main?ref_type=HEADS) on top `uradvd`.
+We mostly override defaults. These could probably been passed via command line.
