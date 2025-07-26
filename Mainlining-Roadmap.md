@@ -49,3 +49,4 @@ This has already been part of [this PR](https://github.com/freifunk-gluon/packag
 
 We have a [changes](https://gitli.stratum0.org/ffbs/uradvd/-/commits/main?ref_type=HEADS) on top `uradvd`.
 We mostly override defaults. These could probably been passed via command line.
+(To apply our changes we also maintain a [fork of OpenWrt Packages](https://gitli.stratum0.org/ffbs/openwrt-packages).)
